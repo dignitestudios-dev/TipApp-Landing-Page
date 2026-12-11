@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "T9R99YWXPJ.com.dignitestudios.perks",
+        "paths": ["/userProfile/*", "/stripeReturn*", "/stripeRefresh*"]
+      }
+    ]
+  }
+}
